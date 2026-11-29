@@ -1,0 +1,4 @@
+#nullable enable
+Core.Ulid.EntityFrameworkCore.NullableUlidValueConverter
+Core.Ulid.EntityFrameworkCore.NullableUlidValueConverter.NullableUlidValueConverter() -> void
+Core.Ulid.EntityFrameworkCore.UlidValueConverter.UlidValueConverter() -> void

@@ -1,0 +1,47 @@
+#nullable enable
+Core.Ulid.MonotonicUlidGenerator
+Core.Ulid.MonotonicUlidGenerator.MonotonicUlidGenerator() -> void
+Core.Ulid.MonotonicUlidGenerator.MonotonicUlidGenerator(System.TimeProvider! timeProvider) -> void
+Core.Ulid.MonotonicUlidGenerator.Next() -> Core.Ulid.Ulid
+Core.Ulid.TimestampDecoder
+Core.Ulid.Ulid
+Core.Ulid.Ulid.CompareTo(Core.Ulid.Ulid other) -> int
+Core.Ulid.Ulid.Randomness.get -> System.ReadOnlyMemory<byte>
+Core.Ulid.Ulid.Timestamp.get -> System.DateTimeOffset
+Core.Ulid.Ulid.ToString(string? format, System.IFormatProvider? formatProvider) -> string!
+Core.Ulid.Ulid.TryFormat(System.Span<char> destination, out int charsWritten, System.ReadOnlySpan<char> format = default(System.ReadOnlySpan<char>), System.IFormatProvider? provider = null) -> bool
+Core.Ulid.Ulid.Ulid() -> void
+Core.Ulid.Ulid.UnixMilliseconds.get -> long
+Core.Ulid.Ulid.Value.get -> string!
+Core.Ulid.UlidComparer
+Core.Ulid.UlidComparer.Compare(Core.Ulid.Ulid x, Core.Ulid.Ulid y) -> int
+Core.Ulid.UlidComparer.Compare(string? x, string? y) -> int
+Core.Ulid.UlidComparer.UlidComparer() -> void
+Core.Ulid.UlidGenerator
+Core.Ulid.UlidParser
+override Core.Ulid.Ulid.ToString() -> string!
+static Core.Ulid.TimestampDecoder.GetTimestamp(string! ulid) -> System.DateTimeOffset
+static Core.Ulid.TimestampDecoder.GetUnixMilliseconds(string! ulid) -> long
+static Core.Ulid.Ulid.IsValid(string? value) -> bool
+static Core.Ulid.Ulid.operator <(Core.Ulid.Ulid left, Core.Ulid.Ulid right) -> bool
+static Core.Ulid.Ulid.operator <=(Core.Ulid.Ulid left, Core.Ulid.Ulid right) -> bool
+static Core.Ulid.Ulid.operator >(Core.Ulid.Ulid left, Core.Ulid.Ulid right) -> bool
+static Core.Ulid.Ulid.operator >=(Core.Ulid.Ulid left, Core.Ulid.Ulid right) -> bool
+static Core.Ulid.Ulid.Parse(string! s, System.IFormatProvider? provider) -> Core.Ulid.Ulid
+static Core.Ulid.Ulid.Parse(string! value) -> Core.Ulid.Ulid
+static Core.Ulid.Ulid.Parse(System.ReadOnlySpan<char> s) -> Core.Ulid.Ulid
+static Core.Ulid.Ulid.Parse(System.ReadOnlySpan<char> s, System.IFormatProvider? provider) -> Core.Ulid.Ulid
+static Core.Ulid.Ulid.TryParse(string? s, System.IFormatProvider? provider, out Core.Ulid.Ulid result) -> bool
+static Core.Ulid.Ulid.TryParse(string? value, out Core.Ulid.Ulid ulid) -> bool
+static Core.Ulid.Ulid.TryParse(System.ReadOnlySpan<char> s, out Core.Ulid.Ulid result) -> bool
+static Core.Ulid.Ulid.TryParse(System.ReadOnlySpan<char> s, System.IFormatProvider? provider, out Core.Ulid.Ulid result) -> bool
+static Core.Ulid.UlidComparer.Instance.get -> Core.Ulid.UlidComparer!
+static Core.Ulid.UlidGenerator.NewString() -> string!
+static Core.Ulid.UlidGenerator.NewUlid() -> Core.Ulid.Ulid
+static Core.Ulid.UlidGenerator.NewUlid(System.DateTimeOffset timestamp) -> Core.Ulid.Ulid
+static Core.Ulid.UlidParser.Parse(string! value) -> Core.Ulid.Ulid
+static Core.Ulid.UlidParser.TryParse(string? value, out Core.Ulid.Ulid ulid) -> bool
+
+
+
+

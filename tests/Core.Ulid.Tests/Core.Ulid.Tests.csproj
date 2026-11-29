@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.15" />
+    <ProjectReference Include="../../src/Core.Ulid/Core.Ulid.csproj" />
+    <ProjectReference Include="../../src/Core.Ulid.EntityFrameworkCore/Core.Ulid.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="../../src/Core.Ulid.Dapper/Core.Ulid.Dapper.csproj" />
+    <ProjectReference Include="../../src/Core.Ulid.MongoDB/Core.Ulid.MongoDB.csproj" />
+    <ProjectReference Include="../../src/Core.Ulid.Json/Core.Ulid.Json.csproj" />
+  </ItemGroup>
+</Project>

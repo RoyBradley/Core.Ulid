@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<PackageId>Core.Ulid.Json</PackageId>
+		<AssemblyName>Core.Ulid.Json</AssemblyName>
+		<RootNamespace>Core.Ulid.Json</RootNamespace>
+		<Description>System.Text.Json string and dictionary key conversion for Ulid.</Description>
+		<PackageIcon>Ulid.jpeg</PackageIcon>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../../Ulid.jpeg"
+		      Pack="true"
+		      PackagePath="\" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="../Core.Ulid/Core.Ulid.csproj" />
+
+	</ItemGroup>
+</Project>
+

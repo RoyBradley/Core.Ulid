@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Core.Ulid.Dapper/Core.Ulid.Dapper.csproj" />
+    <Project Path="src/Core.Ulid.EntityFrameworkCore/Core.Ulid.EntityFrameworkCore.csproj" />
+    <Project Path="src/Core.Ulid.Json/Core.Ulid.Json.csproj" />
+    <Project Path="src/Core.Ulid.MongoDB/Core.Ulid.MongoDB.csproj" />
+    <Project Path="src/Core.Ulid/Core.Ulid.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Core.Ulid.Tests/Core.Ulid.Tests.csproj" />
+  </Folder>
+</Solution>

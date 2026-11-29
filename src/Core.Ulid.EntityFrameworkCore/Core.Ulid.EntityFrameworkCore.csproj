@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<PackageId>Core.Ulid.EntityFrameworkCore</PackageId>
+		<AssemblyName>Core.Ulid.EntityFrameworkCore</AssemblyName>
+		<RootNamespace>Core.Ulid.EntityFrameworkCore</RootNamespace>
+		<Description>Entity Framework Core text conversion for Ulid.</Description>
+		<PackageIcon>Ulid.jpeg</PackageIcon>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../../Ulid.jpeg"
+		      Pack="true"
+		      PackagePath="\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="../Core.Ulid/Core.Ulid.csproj" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.15" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="3.3.4" PrivateAssets="all" />
+		<AdditionalFiles Include="PublicAPI.Shipped.txt" />
+		<AdditionalFiles Include="PublicAPI.Unshipped.txt" />
+	</ItemGroup>
+</Project>
+
+

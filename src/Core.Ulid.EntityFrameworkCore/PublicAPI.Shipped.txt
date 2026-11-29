@@ -1,0 +1,4 @@
+#nullable enable
+Core.Ulid.EntityFrameworkCore.UlidValueConverter
+Core.Ulid.EntityFrameworkCore.UlidValueConverter.UlidValueConverter(Microsoft.EntityFrameworkCore.Storage.ValueConversion.ConverterMappingHints? mappingHints) -> void
+
