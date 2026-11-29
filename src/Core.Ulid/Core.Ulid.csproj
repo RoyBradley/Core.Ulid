@@ -1,27 +1,30 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <PackageId>Core.Ulid</PackageId>
-    <AssemblyName>Core.Ulid</AssemblyName>
-    <RootNamespace>Core.Ulid</RootNamespace>
-    <Description>Canonical ULIDs with cryptographic and monotonic generation.</Description>
-	  <PackageIcon>Ulid.jpeg</PackageIcon>
-  </PropertyGroup>
-  
-  <ItemGroup>
-      <None Include="../../Ulid.jpeg"
-            Pack="true"
-            PackagePath="\" />
-</ItemGroup>
-  
-  <ItemGroup>
-    <InternalsVisibleTo Include="Core.Ulid.Tests" />
-    
-  </ItemGroup>
-  <ItemGroup>
-    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="3.3.4" PrivateAssets="all" />
-    <AdditionalFiles Include="PublicAPI.Shipped.txt" />
-    <AdditionalFiles Include="PublicAPI.Unshipped.txt" />
-  </ItemGroup>
+	<PropertyGroup>
+		<PackageId>Core.Ulid</PackageId>
+		<AssemblyName>Core.Ulid</AssemblyName>
+		<RootNamespace>Core.Ulid</RootNamespace>
+		<Description>Canonical ULIDs with cryptographic and monotonic generation.</Description>
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<PackageIcon>Ulid.jpeg</PackageIcon>
+		<DebugType>portable</DebugType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../../Ulid.jpeg"
+			  Pack="true"
+			  PackagePath="\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<InternalsVisibleTo Include="Core.Ulid.Tests" />
+
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="3.3.4" PrivateAssets="all" />
+		<AdditionalFiles Include="PublicAPI.Shipped.txt" />
+		<AdditionalFiles Include="PublicAPI.Unshipped.txt" />
+	</ItemGroup>
 </Project>
 
 

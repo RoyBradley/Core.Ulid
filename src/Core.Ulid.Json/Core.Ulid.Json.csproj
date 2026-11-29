@@ -5,7 +5,16 @@
 		<RootNamespace>Core.Ulid.Json</RootNamespace>
 		<Description>System.Text.Json string and dictionary key conversion for Ulid.</Description>
 		<PackageIcon>Ulid.jpeg</PackageIcon>
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<DebugType>portable</DebugType>
 	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.SourceLink.GitHub"
+		                  Version="8.0.0"
+		                  PrivateAssets="All" />
+	</ItemGroup>
 
 	<ItemGroup>
 		<None Include="../../Ulid.jpeg"
